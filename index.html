@@ -266,12 +266,26 @@ src="https://www.facebook.com/tr?id=30375641402039968&ev=PageView&noscript=1"
     font-family: 'Poppins', sans-serif; font-weight: 700;
     font-size: clamp(1.42rem, 2.6vw, 2.15rem);
     line-height: 1.36;
-    text-wrap: balance;
+    text-wrap: initial;
     color: #FFFDF8;
-    max-width: 820px;
+    max-width: 1000px;
     margin: 0 auto 14px;
   }
   .hero h1 span { color: var(--gold-bright); }
+  .hero h1 .h1-top,
+  .hero h1 .h1-line,
+  .hero h1 .h1-hook { color: #FFFDF8; }
+  .hero h1 .h1-top,
+  .hero h1 .h1-hook { display: block; }
+  .hero h1 .h1-line { display: inline; }
+  .hero h1 .h1-hook-accent { color: var(--gold-bright); }
+  .hero h1 .h1-hairline {
+    display: block;
+    width: 108px;
+    height: 1.5px;
+    margin: 10px auto 9px;
+    background: linear-gradient(90deg, transparent, rgba(244, 210, 123, 0.92), transparent);
+  }
   .hero-sub {
     font-size: 0.98rem;
     color: #F2E2C4;
@@ -989,7 +1003,10 @@ src="https://www.facebook.com/tr?id=30375641402039968&ev=PageView&noscript=1"
     .sec-sub { font-size: 0.9rem; line-height: 1.62; }
     .hero { padding: 20px 0 32px; }
     .hero-badge { font-size: 0.72rem; padding: 5px 12px; margin-bottom: 10px; }
-    .hero h1 { font-size: 1.24rem; line-height: 1.4; margin-bottom: 12px; max-width: 350px; }
+    .hero h1 { font-size: 1.24rem; line-height: 1.4; margin-bottom: 12px; max-width: 372px; }
+    .hero h1 .h1-line { display: block; }
+    .hero h1 .h1-hairline { width: 92px; margin: 9px auto 8px; }
+    .hero h1 .h1-hook-accent { display: block; }
     .mockup-stage { height: 224px; margin: 0 auto 14px; }
     .book-card.main { width: 142px; }
     .book-card.left { width: 112px; transform: translateX(-78px) translateY(12px) rotateZ(-8deg); }
@@ -1069,6 +1086,10 @@ src="https://www.facebook.com/tr?id=30375641402039968&ev=PageView&noscript=1"
     .offer-left { padding: 24px 20px; }
     footer { padding-bottom: 96px; }
   }
+  @media (max-width: 380px) {
+    .hero h1 .h1-top { text-wrap: balance; }
+    .hero h1 .h1-top .h1-line { display: inline; }
+  }
 </style>
 </head>
 <body>
@@ -1104,7 +1125,11 @@ src="https://www.facebook.com/tr?id=30375641402039968&ev=PageView&noscript=1"
     <!-- BACKUP (Previous Hero Headline):
     <h1>घरातील नकारात्मक ऊर्जा, पैशातील अडथळे आणि रोजचा ताण दूर करा — <span>कोणत्याही तोडफोडीशिवाय!</span></h1>
     -->
-    <h1>घरात पैसा टिकत नाही, सतत अडथळे आणि अशांतता जाणवतेय जाणून घ्या घरातील वास्तुदोष — <span>तोडफोडीशिवाय</span></h1>
+    <h1>
+      <span class="h1-top"><span class="h1-line">घरात पैसा टिकत नाही,</span> <span class="h1-line">सतत अडथळे आणि अशांतता जाणवतेय?</span></span>
+      <span class="h1-hairline" aria-hidden="true"></span>
+      <span class="h1-hook"><span class="h1-line">जाणून घ्या घरातील वास्तुदोष</span> <span class="h1-hook-accent">— तोडफोडीशिवाय</span></span>
+    </h1>
 
     <div class="mockup-stage">
       <div class="mockup-glow"></div>
